@@ -1,0 +1,10 @@
+<idea-plugin>
+    <id>com.github.hechtcarmel.jetbrainsindexmcpplugin.gradle.sync.tool</id>
+    <name>GradSyncBridge</name>
+    <version>1.0.0</version>
+    <vendor email="support@example.com" url="https://example.com">JetBrains Index MCP</vendor>
+    <description>
+        Minimal plugin containing only Gradle sync MCP implementation (`ide_gradle_sync`)
+    </description>
+    <depends>com.intellij.modules.platform</depends>
+</idea-plugin>

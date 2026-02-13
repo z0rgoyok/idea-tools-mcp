@@ -1,0 +1,39 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+*.ipr
+*.iws
+*.iws
+
+# Gradle
+.gradle/
+build/
+!gradle-wrapper.jar
+
+# JVM / Kotlin
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# OS
+.DS_Store
+.DS_Store?
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# IDE temporary files
+*~
+*.swp
+*.swo
+
+# Plugin Sandbox / IntelliJ platform temporary files
+.sandbox/
+
+# Other local artifacts
+.idea_modules/
